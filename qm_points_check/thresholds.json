@@ -1,0 +1,28 @@
+{
+  "rows": [
+    {
+      "year": 2024,
+      "source": "FR 2024-27553 and FR 2025-22773, 12 CFR 1026 Supp. I, comment 43(e)(3)(ii)-1.x",
+      "loan_amounts": ["130461", "78277", "26092", "16308"],
+      "dollar_caps": ["3914", "1305"]
+    },
+    {
+      "year": 2025,
+      "source": "FR 2024-27553 (the 2025 rule), 12 CFR 1026 Supp. I, comment 43(e)(3)(ii)-1.xi",
+      "loan_amounts": ["134841", "80905", "26968", "16855"],
+      "dollar_caps": ["4045", "1348"],
+      "disagreement": {
+        "tier": "D",
+        "used": "1348 (FR 2024-27553, the 2025 rule)",
+        "other": "1305 (FR 2025-22773 reprint; eCFR as of 2026-11-20)",
+        "note": "official texts disagree ($1,305 vs $1,348)"
+      }
+    },
+    {
+      "year": 2026,
+      "source": "FR 2025-22773 (effective 2026-01-01), 12 CFR 1026 Supp. I, comment 43(e)(3)(ii)-1.xii",
+      "loan_amounts": ["137958", "82775", "27592", "17245"],
+      "dollar_caps": ["4139", "1380"]
+    }
+  ]
+}

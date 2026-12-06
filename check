@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+# Offline check for qm-points-check: unit tests, then the CLI on the committed sample files.
+set -u
+cd "$(dirname "$0")" || exit 1
+export PYTHONDONTWRITEBYTECODE=1
+fail=0
+python3 -B -m unittest discover -s tests -t . || fail=1
+run() { python3 -B -m qm_points_check "$@" >/dev/null 2>&1; }
+run samples/pass-2026.json || { echo "expected exit 0 for samples/pass-2026.json"; fail=1; }
+run samples/d-tier-2025.json || { echo "expected exit 0 for samples/d-tier-2025.json"; fail=1; }
+run samples/fail-2026.json; [ $? -eq 1 ] || { echo "expected exit 1 for samples/fail-2026.json"; fail=1; }
+run README.md; [ $? -eq 2 ] || { echo "expected exit 2 for a file that is not a loan file"; fail=1; }
+if [ $fail -eq 0 ]; then echo "check: ok"; else echo "check: FAILED"; fail=1; fi
+exit $fail

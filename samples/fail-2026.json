@@ -1,0 +1,45 @@
+{
+  "consummation_date": "2026-06-15",
+  "note_amount": "60000",
+  "amount_financed": "58800",
+  "fees": [
+    {
+      "name": "Origination charge",
+      "amount": "2000",
+      "category": "finance_charge",
+      "paid_to": "creditor"
+    },
+    {
+      "name": "Processing fee",
+      "amount": "300",
+      "category": "finance_charge",
+      "paid_to": "creditor"
+    },
+    {
+      "name": "Creditor appraisal",
+      "amount": "450",
+      "category": "real_estate_4c7",
+      "paid_to": "creditor",
+      "reasonable": true,
+      "financed": true
+    },
+    {
+      "name": "Single-premium credit insurance",
+      "amount": "600",
+      "category": "credit_insurance",
+      "paid_to": "third_party",
+      "financed": true
+    },
+    {
+      "name": "Discount points",
+      "amount": "600",
+      "category": "discount_points",
+      "paid_to": "creditor"
+    }
+  ],
+  "discount": {
+    "points_paid": "1",
+    "undiscounted_rate": "8.4",
+    "apor": "6"
+  }
+}
