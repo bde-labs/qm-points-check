@@ -1,0 +1,21 @@
+{
+  "consummation_date": "2025-09-30",
+  "note_amount": "20000",
+  "amount_financed": "19600",
+  "fees": [
+    {
+      "name": "Origination charge",
+      "amount": "900",
+      "category": "finance_charge",
+      "paid_to": "creditor"
+    },
+    {
+      "name": "Upfront mortgage insurance",
+      "amount": "300",
+      "category": "pmi_upfront",
+      "paid_to": "third_party",
+      "refundable_pro_rata": true,
+      "fha_equivalent_amount": "100"
+    }
+  ]
+}

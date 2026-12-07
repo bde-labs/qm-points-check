@@ -1,0 +1,56 @@
+{
+  "consummation_date": "2026-03-02",
+  "note_amount": "300000.00",
+  "amount_financed": "296500.00",
+  "fees": [
+    {
+      "name": "Origination charge",
+      "amount": "2250.00",
+      "category": "finance_charge",
+      "paid_to": "creditor"
+    },
+    {
+      "name": "Processing fee",
+      "amount": "695.00",
+      "category": "finance_charge",
+      "paid_to": "creditor"
+    },
+    {
+      "name": "Discount points",
+      "amount": "3000.00",
+      "category": "discount_points",
+      "paid_to": "creditor"
+    },
+    {
+      "name": "Credit report",
+      "amount": "45.00",
+      "category": "finance_charge",
+      "paid_to": "third_party"
+    },
+    {
+      "name": "Independent appraisal",
+      "amount": "600.00",
+      "category": "real_estate_4c7",
+      "paid_to": "third_party",
+      "reasonable": true
+    },
+    {
+      "name": "Prepaid interest",
+      "amount": "410.00",
+      "category": "interest",
+      "paid_to": "creditor"
+    },
+    {
+      "name": "Loan officer salary",
+      "amount": "1800.00",
+      "category": "lo_comp",
+      "paid_to": "loan_originator",
+      "lo_employee_of": "creditor"
+    }
+  ],
+  "discount": {
+    "points_paid": "1",
+    "undiscounted_rate": "6.375",
+    "apor": "5.9"
+  }
+}
